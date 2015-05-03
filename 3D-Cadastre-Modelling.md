@@ -27,7 +27,7 @@ I only used some certain elements of the CCDM model to make the project simpler.
   </td>
 
   <tr>
-    <td valign="top" colspan="2"><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/map-3d-1.png" height="230">
+    <td colspan="2" valign="top"><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/map-3d-1.png" height="230">
   <tr/>
 
   <tr>
