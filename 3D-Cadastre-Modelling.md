@@ -16,7 +16,7 @@ I only used some certain elements of the CCDM model to make the project simpler.
   <tr>
     <td><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/undertgrund-map-2d-1.png" width="200">
     <td><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/undergrund-map-2d-2.png" width="200">
-    <td></td>
+    <td width="300"></td>
   <tr/>
   <tr>
     <td colspan="3"><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/undergrund-map-3d-1.png" height="185">
